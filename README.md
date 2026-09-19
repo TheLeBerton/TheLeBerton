@@ -1,11 +1,22 @@
-# Hi, I'm TheLeBerton
+# Hi, I'm Leo 👋
 
-I’m a student at 42, focused on systems programming and building reliable, well-structured software.
+Student at **École 42**, focused on systems programming and building reliable, well-structured software.
 
-I enjoy solving problems, designing clean architectures, and continuously improving how I work.
+All my projects live in the **[leberton-dev](https://github.com/leberton-dev)** organization.
 
-Right now, I’m working through the [C++ modules](https://github.com/TheLeBerton/CPP) from the 42 curriculum while developing personal projects like [lpass](https://github.com/TheLeBerton/lpass), a lightweight password manager, and [tchat](https://github.com/TheLeBerton/tchat), a terminal-based chat application. I also maintain my own [.dotfiles](https://github.com/TheLeBerton/.dotfiles) to keep a consistent and efficient development environment.
+## Currently working on
 
-I currently care about writing simple, maintainable code and finishing what I start. I try to use GitHub issues and projects to stay organized and treat each project as a way to improve both technically and in discipline.
+- **[42-cpp-modules](https://github.com/leberton-dev/42-cpp-modules)**: the 42 C++ curriculum (currently module 03)
+- **[mastermind](https://github.com/leberton-dev/mastermind)**: a roguelike take on Mastermind in Python, with relics, shops, bosses and jokers
+- **[.dotfiles](https://github.com/leberton-dev/.dotfiles)**: my Neovim / tmux / shell setup
 
-Outside of coding, I enjoy strategy-driven thinking, whether through chess or games like Factorio and Satisfactory.
+## Other projects
+
+- **[lpass](https://github.com/leberton-dev/lpass)**: a local password manager for Linux, written in C
+- **[tchat](https://github.com/leberton-dev/tchat)**: a terminal chat (client/server) in Python
+- **Small C libs**: [libgetarg](https://github.com/leberton-dev/libgetarg), [libsbuf](https://github.com/leberton-dev/libsbuf), [libvdfc](https://github.com/leberton-dev/libvdfc)
+- **[42 projects](https://github.com/leberton-dev/42-project-index)**: libft, printf, push_swap, philosophers, and more
+
+## Outside of code
+
+Chess, Video Games and a lot of learning.
