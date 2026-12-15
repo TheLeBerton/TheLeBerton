@@ -2,6 +2,8 @@
 
 Student at **École 42**, focused on systems programming and building reliable, well-structured software.
 
+![triangle](https://github.com/TheLeBerton/TheLeBerton/raw/main/assets/triangle.gif)
+
 All my projects live in the **[leberton-dev](https://github.com/leberton-dev)** organization.
 
 ## Currently working on
